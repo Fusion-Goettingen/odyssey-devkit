@@ -2,7 +2,7 @@
     <h1>Odyssey</h1>
     <br />
     <br />
-    <a href="https://arxiv.org/abs/2512.14428">Paper</a>
+    <a href="https://journals.sagepub.com/doi/10.1177/02783649261495584">Paper</a>
     <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
     <a href="https://odyssey.uni-goettingen.de/download/">Download</a>
     <span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>
@@ -38,16 +38,16 @@ python3 example.py
 to see our dataloader in action.
 
 ## :pencil: Citation
-Odyssey has been accepted for publication in *The International Journal of Robotics Research (IJRR)* and is currently in production. Until the final published version becomes available, please cite the arXiv preprint below. We will update this citation once the final version is available.
-
 ```
-@ARTICLE{kurda26odyssey,
-  author={Aaron Kurda and Simon Steuernagel and Lukas Jung and Marcus Baum},
-  year={2026},
-  eprint={2512.14428},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO},
-  url={https://arxiv.org/abs/2512.14428}, 
+@article{kurda26odyssey,
+    author = {Aaron Kurda and Simon Steuernagel and Lukas Jung and Marcus Baum},
+    title ={Odyssey: An automotive lidar-inertial odometry dataset with GNSS-denied situations},
+    journal = {The International Journal of Robotics Research},
+    volume = {0},
+    number = {0},
+    pages = {02783649261495584},
+    year = {2026},
+    doi = {10.1177/02783649261495584}
 }
 ```
 
